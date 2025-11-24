@@ -1,7 +1,7 @@
 [project]
 name = "cache-patterns"
 version = "0.1.0"
-description = "Add your description here"
+description = "Common cache-to-database coordination strategies with their implementation with Redis and MySQL"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
