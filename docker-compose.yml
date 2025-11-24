@@ -1,0 +1,24 @@
+services:
+  redis:
+    image: redis:7
+    container_name: redis-cache
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+  mysql:
+    image: mysql:8
+    container_name: mysql-db
+    ports:
+      - "3307:3306"
+    environment:
+      MYSQL_ROOT_PASSWORD: cache_demo
+      MYSQL_DATABASE: cache_demo
+      MYSQL_USER: cache_demo
+      MYSQL_PASSWORD: cache_demo
+    volumes:
+      - mysql_data:/var/lib/mysql
+  
+volumes:
+  redis_data:
+  mysql_data:
